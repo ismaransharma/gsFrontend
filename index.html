@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GS PRINT</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/DrawSVGPlugin.min.js"></script>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== PRELOADER ===== -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="loader-text">GS PRINT</div>
+            <svg width="400" height="150" viewBox="0 0 400 150">
+                <path class="paint-path" d="M10,75 C100,10, 300,10, 390,75" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg fixed-top bg-white">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3 text-primary" href="#">GS PRINT</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="#" class="text-decoration-none"><i class="fas fa-search"></i></a>
+                        <a href="#" class="cart-icon text-decoration-none">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container text-center position-relative">
+                <h1>GS PRINT</h1>
+                <p>You Think, We Print</p>
+                <a href="#" class="btn btn-shop">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="py-5" id="cate">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Shop by Category</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="category-card">
+                            <div class="cate-overlay">
+                                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                                    alt="Electronics">
+                                <div class="category-overlay">
+                                    <div class="category-title">Electronics</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="category-card">
+                            <div class="cate-overlay">
+                                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500"
+                                    alt="Fashion">
+                                <div class="category-overlay">
+                                    <div class="category-title">Fashion</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="category-card">
+                            <div class="cate-overlay">
+                                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500"
+                                    alt="Home">
+                                <div class="category-overlay">
+                                    <div class="category-title">Home & Living</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Featured Products</h2>
+                </div>
+                <div class="row g-4">
+
+                    <!-- ==== Product 1 ==== -->
+                    <div class="col-md-3">
+                        <div class="product-card" data-id="1">
+                            <!-- Link to detail page -->
+                            <a href="details.html?id=1" class="product-link">
+                                <img src="https://img.drz.lazcdn.com/static/np/p/55452ff81b94408df9a0011dbacd6479.jpg_720x720q80.jpg"
+                                    alt="Headphones" class="product-img">
+                                <div class="product-info">
+                                    <h5 class="product-title">Wireless Headphones</h5>
+                                </div>
+                            </a>
+                            <div class="product-info-price">
+                                <p class="product-price">$99.99</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==== Product 2 ==== -->
+                    <div class="col-md-3">
+                        <div class="product-card" data-id="2">
+                            <a href="details.html?id=2" class="product-link">
+                                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                                    alt="Sneakers" class="product-img">
+                                <div class="product-info">
+                                    <h5 class="product-title">Running Sneakers</h5>
+                                </div>
+                            </a>
+                            <div class="product-info-price">
+                                <p class="product-price">$79.99</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==== Product 3 ==== -->
+                    <div class="col-md-3">
+                        <div class="product-card" data-id="3">
+                            <a href="details.html?id=3" class="product-link">
+                                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+                                    alt="L questions" class="product-img">
+                                <div class="product-info">
+                                    <h5 class="product-title">UltraBook Pro</h5>
+                                </div>
+                            </a>
+                            <div class="product-info-price">
+                                <p class="product-price">$1,299.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==== Product 4 ==== -->
+                    <div class="col-md-3">
+                        <div class="product-card" data-id="4">
+                            <a href="details.html?id=4" class="product-link">
+                                <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=500"
+                                    alt="Watch" class="product-img">
+                                <div class="product-info">
+                                    <h5 class="product-title">Smart Watch</h5>
+                                </div>
+                            </a>
+                            <div class="product-info-price">
+                                <p class="product-price">$249.99</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container text-center">
+                <h3>Stay Updated</h3>
+                <p>Get exclusive deals and new arrivals straight to your inbox.</p>
+                <form class="d-inline-flex mt-3 w-100 w-md-auto">
+                    <input type="email" placeholder="Your email address" class="form-control">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <h5>GS PRINT</h5>
+                        <p>Your trusted online store for quality products at great prices.</p>
+                    </div>
+                    <div class="col-md-2 mb-4 footer-links">
+                        <h5>Quick Links</h5>
+                        <a href="#">About Us</a>
+                        <a href="#">Contact</a>
+                        <a href="#">FAQs</a>
+                        <a href="#">Shipping</a>
+                    </div>
+                    <div class="col-md-2 mb-4 footer-links">
+                        <h5>Categories</h5>
+                        <a href="#">Electronics</a>
+                        <a href="#">Fashion</a>
+                        <a href="#">Home</a>
+                        <a href="#">Sports</a>
+                    </div>
+                    <div class="col-md-4 mb-4 text-md-end">
+                        <h5>Follow Us</h5>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="bg-secondary">
+                <p class="text-center mb-0">&copy; 2025 GS PRINT. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
